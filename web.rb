@@ -4,6 +4,7 @@ require 'active_support/cache'
 require 'active_support/core_ext/object'
 
 require_relative './airtable'
+require_relative './submit'
 
 configure do
   mime_type :plaintext, 'text/plain'

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit a Slack icon</title>
+  <style>
+    html { color-scheme: light dark; }
+    body { margin: 2rem; max-width: 32rem; }
+    label { display: block; margin: 1rem 0; }
+    input { display: block; margin-top: 0.25rem; }
+  </style>
+</head>
+<body>
+<h1>Submit a Slack icon</h1>
+<% if @message %><p><b><%= Rack::Utils.escape_html(@message) %></b></p><% end %>
+<form method="post" action="/submit" enctype="multipart/form-data">
+  <label>name <input name="name" maxlength="60" required></label>
+  <label>made by <input name="creator" maxlength="60" required></label>
+  <label>image (square png, jpg or gif, 2 MB max) <input type="file" name="icon" accept="image/png,image/jpeg,image/gif" required></label>
+  <button>submit</button>
+</form>
+<p><a href="/">back to all icons</a></p>
+</body>
+</html>
