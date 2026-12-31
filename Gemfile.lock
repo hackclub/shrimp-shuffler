@@ -44,13 +44,13 @@ GEM
       connection_pool (>= 2.2.4, < 4)
     net-protocol (0.4.0)
       timeout
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     norairrecord (0.5.1)
       faraday (>= 1.0, < 3.0)
       faraday-net_http_persistent
       net-http-persistent
     prism (1.9.0)
-    puma (8.0.2)
+    puma (8.0.4)
       nio4r (~> 2.0)
     rack (3.2.7)
     rack-protection (4.2.1)
@@ -89,7 +89,7 @@ PLATFORMS
 DEPENDENCIES
   activesupport (~> 8.1, >= 8.1.4)
   norairrecord (~> 0.5.1)
-  puma (~> 8.0, >= 8.0.2)
+  puma (~> 8.0)
   rackup (~> 2.3, >= 2.3.1)
   rake (~> 13.4, >= 13.4.2)
   sinatra (~> 4.2)
