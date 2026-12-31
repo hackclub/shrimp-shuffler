@@ -18,4 +18,4 @@ gem "activesupport", "~> 8.1", ">= 8.1.4"
 
 gem "rackup", "~> 2.3", ">= 2.3.1"
 
-gem "puma", "~> 8.0", ">= 8.0.2"
+gem "puma", "~> 8.0"
